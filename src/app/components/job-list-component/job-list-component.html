@@ -1,0 +1,34 @@
+<!-- <ul>
+    @for(job of jobs; track job.id; let i = $index){
+        @if(job.company){
+            <li><div>
+
+                <h3>{{i+1}} {{job.company}}</h3>
+                <span>{{job.role}}</span>
+                <p>{{job.status}}</p>
+                
+                </div>
+            </li>
+        }@else{
+            <li>Untitled Job</li>
+        }   
+    }@empty{
+        <li>No Job Found</li>
+    }
+</ul> -->
+
+<ul>
+    @for(job of jobs; track job.id){
+        <li>
+            <app-job-card-component [job]="job"></app-job-card-component>
+        </li>
+        
+    }
+</ul>
+
+                <!-- <h3>{{i+1}} {{job.company}}</h3>
+                <span>{{job.role}}</span>
+                <p>{{job.status}}</p> -->
+
+
+    
